@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mubinabonu Talim Ilovasi</title>
+  <style>
+    :root {
+      --main-color: #4B0082;
+      --accent-color: #ffb703;
+      --background: #fdfcfa;
+      --card-bg: #ffffff;
+      --shadow: rgba(0, 0, 0, 0.1);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background-color: var(--background);
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: var(--main-color);
+      color: white;
+      padding: 1rem 2rem;
+      text-align: center;
+      box-shadow: 0 2px 6px var(--shadow);
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      background-color: #eee;
+      padding: 1rem;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: var(--main-color);
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: var(--accent-color);
+    }
+
+    .container {
+      padding: 2rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+
+    .card {
+      background-color: var(--card-bg);
+      border-radius: 12px;
+      padding: 1.5rem;
+      box-shadow: 0 4px 12px var(--shadow);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      color: var(--main-color);
+      margin-bottom: 0.8rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background-color: #ddd;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 500px) {
+      nav {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Mubinabonu Ta'lim Ilovasi</h1>
+    <p>Kitoblar, Testlar, Matnlar va Topshiriqlar</p>
+  </header>
+
+  <nav>
+    <a href="#kitoblar">Kitoblar</a>
+    <a href="#testlar">Testlar</a>
+    <a href="#matnlar">Matnlar</a>
+    <a href="#topshiriqlar">Topshiriqlar</a>
+  </nav>
+
+  <main class="container">
+    <section class="card" id="kitoblar">
+      <h3>📚 Kitoblar</h3>
+      <p>Bu yerda PDF yoki matn ko‘rinishidagi darsliklar bo‘ladi. Har bir kitob nomi, qisqacha tavsifi va yuklab olish tugmasi bo‘ladi.</p>
+    </section>
+
+    <section class="card" id="testlar">
+      <h3>📝 Testlar</h3>
+      <p>Variantli savollar va avtomatik javob tekshirish tizimi. Har bir testda savollar, variantlar va "Tekshirish" tugmasi bo‘ladi.</p>
+    </section>
+
+    <section class="card" id="matnlar">
+      <h3>📄 Matnlar</h3>
+      <p>Matnlar o‘qiladi va ostida savollar bo‘ladi. Har bir matn o‘qish qobiliyatini oshirishga yordam beradi.</p>
+    </section>
+
+    <section class="card" id="topshiriqlar">
+      <h3>✅ Topshiriqlar</h3>
+      <p>Har bir darsga doir topshiriqlar foydalanuvchi uchun interaktiv ko‘rinishda beriladi. Javoblarni yozish imkoniyati bo‘ladi.</p>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 Mubinabonu Talim Platformasi | Barcha huquqlar himoyalangan.
+  </footer>
+</body>
+</html>
